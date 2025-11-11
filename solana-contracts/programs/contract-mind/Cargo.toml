@@ -1,0 +1,24 @@
+[package]
+name = "contract-mind"
+version = "0.1.0"
+description = "ContractMind Agent Registry and Revenue Distribution on Solana"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "contract_mind"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+# Enable IDL build feature for Anchor CLI to generate IDL files
+# This maps to the features provided by anchor-lang and anchor-spl.
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "0.32.1"
+anchor-spl = "0.32.1"
