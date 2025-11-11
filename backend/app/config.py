@@ -20,10 +20,6 @@ class Settings(BaseSettings):
     DEBUG: bool = False
     ENVIRONMENT: str = "development"
 
-    # Server
-    HOST: str = "0.0.0.0"
-    PORT: int = 8000
-    WORKERS: int = 4
 
     # Solana Configuration (Primary blockchain)
     SOLANA_RPC_URL: str = "https://api.devnet.solana.com"
